@@ -1,3 +1,10 @@
+# [1.28.0](https://github.com/Hack-and-Slash-Framework/HNSF-Quantum-3D/compare/v1.27.4...v1.28.0) (2027-01-01)
+
+
+### Features
+
+* AttackInstanceID for combat boxes ([2e93f74](https://github.com/Hack-and-Slash-Framework/HNSF-Quantum-3D/commit/2e93f741042adcad90d19fedc167561db6302d07))
+
 ## [1.27.4](https://github.com/Hack-and-Slash-Framework/HNSF-Quantum-3D/compare/v1.27.3...v1.27.4) (2026-11-23)
 
 
