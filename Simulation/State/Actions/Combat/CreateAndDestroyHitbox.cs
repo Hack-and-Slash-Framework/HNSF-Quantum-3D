@@ -67,6 +67,14 @@ namespace HnSF.core.state.actions
             frame.Add(hitboxEntity, new Parented3D() { parent = entity, localOffset = realOffset, localEuler = realRotation });
             frame.Add(hitboxEntity, hitboxPhysicsCollider);
             hitboxList.Add(hitboxEntity);
+
+            if (frame.Unsafe.TryGetPointer<WithAttackInstanceId>(entity, out var parentWithAttackInstanceId))
+            {
+                frame.Add(hitboxEntity, new WithAttackInstanceId()
+                {
+                    id = parentWithAttackInstanceId->id
+                });
+            }
             return false;
         }
 
